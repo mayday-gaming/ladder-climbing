@@ -1,44 +1,45 @@
 # Changelog
 
-Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), versioni [SemVer](https://semver.org/lang/it/).
+All notable changes to this game are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
-## [1.2.0] — 2026-11-18
+## [1.2.0] - 2026-11-18
 
-### Aggiunto
+### Added
 
-- Tre nuovi eroi: **Martina** la Project Manager, **Ops** il sistemista e **Sora Rita** la centralinista, ognuno con arma, Sinergia, abilità, difetto comico e alleato proprio (Lavagna Kanban, Rack, Centralino).
-- Prologo degli stagisti in tre atti con boss finale: il **Dott. Cavillo** dell'Ufficio Contratti (clausole, salti col timbro, stordimento, carica con la penna).
-- Menu della **pausa caffè** rifatto: riprendi, ricomincia il livello, musica on/off e ritorno al menu principale (con conferma); ritorno al menu anche dal game over.
+- Three new heroes: **Martina** the project manager, **Ops** the sysadmin and **Sora Rita** the receptionist, each with a weapon, Synergy, ability, comic flaw and ally.
+- The interns' prologue in three acts, with the final boss **Dott. Cavillo** of the Contracts Office.
+- A new **coffee-break** pause menu: resume, restart the level, music on/off and back to the main menu; back to the menu from game over too.
 
-### Modificato
+### Changed
 
-- Schermata di scelta ridisegnata per sette eroi: striscia di ritratti e pannello di dettaglio con arma, abilità, alleato e difetto; sul touch il primo tocco seleziona, il secondo avvia.
+- Hero select redesigned for seven heroes: a strip of portraits and a detail panel; on touch, the first tap selects and the second starts.
 
-### Rimosso
+### Removed
 
-- **Anzu** non è più selezionabile.
+- **Anzu** is no longer playable.
 
-## [1.1.0] — 2026-11-16
+## [1.1.0] - 2026-11-16
 
-### Aggiunto
+### Added
 
-- June diventa **August**, una volpe: orecchie a punta, muso, guance bianche e lunga coda animata.
-- Schermata animata **Come si gioca** dopo la scelta dell'eroe (tastiera o touch), con una mini-animazione per ogni mossa e l'alleato dell'eroe.
-- HUD legato alla scena: tinta del piano, ritratto vivo dell'eroe, dissolvenza quando il giocatore o il boss ci passano sotto.
-- Pipeline di build con esbuild: sorgenti in `src/`, `index.html` generato come file unico.
-- Test unitari, di integrità dati, playthrough headless per ogni eroe ed e2e in Chromium.
-- ESLint, Prettier, EditorConfig, workflow CI su GitHub Actions.
+- June becomes **August**, a fox, with pointed ears, a muzzle, white cheeks and a long animated tail.
+- An animated **How to play** screen after hero select, with a mini-animation for every move.
+- A scene-aware HUD with the floor's tint, a live hero portrait and auto-fade.
+- An esbuild pipeline: sources in `src/`, `index.html` generated as a single file.
+- Unit, data integrity, headless playthrough and e2e tests; ESLint, Prettier, EditorConfig and CI.
 
-### Modificato
+### Changed
 
-- Il gioco è diviso in moduli ES (engine / data / game / render) invece di un unico script.
-- Stato mutabile condiviso esplicito negli oggetti `G`, `V` ed `edges`.
-- Font estratti in `assets/fonts/` e incorporati in fase di build.
+- The game is split into ES modules instead of one script, with explicit shared state in `G`, `V` and `edges`, and fonts embedded at build time.
 
-### Rimosso
+### Removed
 
-- Codice morto (helper e variabili mai usati).
+- Dead code.
 
-## [1.0.0]
+## [1.0.0] - 2026-11-14
 
-- Prima versione completa: 5 eroi, 7 livelli, boss, alleati, consulenti, quadri degli stagisti.
+First complete version: five heroes, seven levels, bosses, allies, consultants and the interns' panels.
+
+[1.2.0]: https://github.com/mayday-gaming/ladder-climbing/compare/1.1.0...1.2.0
+[1.1.0]: https://github.com/mayday-gaming/ladder-climbing/compare/1.0.0...1.1.0
+[1.0.0]: https://github.com/mayday-gaming/ladder-climbing/releases/tag/1.0.0
